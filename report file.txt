@@ -1,0 +1,2 @@
+The keyword "if" was found 25 times.
+The keyword "else" was found 1 times.
